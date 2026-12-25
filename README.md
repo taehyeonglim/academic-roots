@@ -123,6 +123,11 @@ compiled from the cited public sources. Research notes and data are shared in
 the spirit of [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) —
 attribution appreciated if you build on this work.
 
+## License
+
+The code is released under the [MIT License](LICENSE). Photos and the genealogy data are
+not included; they follow the credits and data license above.
+
 ---
 
 *Built by [Taehyeong Lim](https://github.com/taehyeonglim) (PhD 2018, one of

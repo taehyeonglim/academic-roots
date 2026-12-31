@@ -52,7 +52,7 @@ Not found (open records): dissertation titles for Reigeluth (1977 BYU — topic
 known: TICCIT CAI experiment) and Merrill (1964 Illinois — published as
 Merrill 1965, J. Educational Psychology 56(5), 225-234).
 
-## R3 — Descendants: 41 graduates found ✅ (2026-07-20, updated 2026-12-31)
+## R3 — Descendants: 46 graduates found ✅ (2026-07-20, updated 2026-12-31)
 
 - **Primary source**: Dennen's official FSU vita (RTF, FSU CV database),
   Wayback capture 2023-08-02 — its "Doctoral Committee Chair" section is
@@ -65,7 +65,7 @@ Merrill 1965, J. Educational Psychology 56(5), 225-234).
   (e.g., Phillips 2021 → Klein; Pearson 2022 → Bertrand Jones; plus the ~44
   "Doctoral Committee Member" CV entries).
 - Her college profile says "more than 30 doctoral students" graduated —
-  consistent with the 41 in the dataset.
+  consistent with the 46 in the dataset.
 
 **Full names resolved for all 12 initials-only entries (2026-07-20)** via ERIC
 dissertation records, FSU commencement program PDFs (registrar.fsu.edu
@@ -78,13 +78,12 @@ upgraded to verified via archived ETD record.
 
 **Re-verify when FSU repository is back up** (it returned 504 all session;
 archived snapshots used where available): exact titles / degree type / semester
-for He, Word, Shi, Park, Crombie, Khamitova, Cates, Jones. Marked
+for He, Shi, Khamitova, Cates, Jones. Marked
 `unverified` or noted in the dataset where applicable.
 
 **Known in-progress (NOT included)**: Young B. K., Lott (chaired
-candidates still listed as current students, July 2026); Tang (may be MS
-alumna). Late 2025–2026 graduates may be missing — recheck DigiNole
-periodically.
+candidates still listed as current students, July 2026). Late 2025–2026
+graduates may be missing — recheck DigiNole periodically.
 
 **Update 2026-12-31 — 7 added, 2 corrected (34 → 41)**:
 
@@ -95,7 +94,18 @@ periodically.
 - Jung: PhD 2024 and dissertation title confirmed via ERIC ED656863; person and
   advisor edge upgraded to verified.
 - Park: removed the Arizona State affiliation and its source — a different
-  person with the same name. Graduation year and title still unconfirmed.
+  person with the same name.
+
+**Update 2026-12-31 (second pass) — 5 added, 3 corrected (41 → 46)**, from the
+FSU commencement programs (same archive URL; Dennen is the sole Major Professor
+in every entry):
+
+- Added: EdD — DeBord (2024-6), Tang (2024-1; the CV's "Tang, Y. M."), Brewer
+  and Feigenbaum (2025-1); PhD — Barrett (2025-6).
+- Park: PhD Summer 2023 and title confirmed (2023-6); now verified.
+- Word: final title confirmed (2025-1). Crombie: EdD confirmed (2025-1).
+- Programs list candidates for the term, so a name can repeat: DeBord is in both
+  2024-1 and 2024-6; the later one is used.
 
 ## R5 — Merrill's doctoral students: 7 found (2026-07-20)
 

@@ -6,7 +6,7 @@ An interactive academic genealogy of [Vanessa P. Dennen](https://vanessadennen.c
 (Professor of Instructional Systems & Learning Technologies, Florida State
 University) — tracing her scholarly lineage upward through her doctoral
 advisors, sideways to her academic siblings (the other doctoral students of
-Charles M. Reigeluth and of M. David Merrill), and downward to the 30+
+Charles M. Reigeluth and of M. David Merrill), and downward to the 46
 doctoral students she has graduated. The tree currently documents **100+
 scholars across five academic generations**, every edge source-cited.
 
@@ -63,7 +63,7 @@ for the full research log, including dead ends.
 
 ## Features
 
-- **Generational grid layout** — ancestors stack above the anchor; 30+
+- **Generational grid layout** — ancestors stack above the anchor; 46
   graduates wrap into a year-sorted grid below, so the whole tree fits on
   one screen
 - **Focus on click** — selecting a person dims everyone outside their direct

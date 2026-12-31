@@ -775,8 +775,13 @@
       "degreeField": "Instructional Systems & Learning Technologies",
       "institution": "Florida State University",
       "year": 2025,
+      "dissertationTitle": "Networked Individualism and Personal Learning Networks (PLN): The Self-Directed Learning Journey of Endometriosis Patients",
       "currentAffiliation": "Founder, Instructional Design Studio LLC",
       "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2025-1.pdf",
+          "label": "FSU Spring Commencement 2025 program (Major Professor: Dennen)"
+        },
         {
           "url": "http://web.archive.org/web/20230802210823/https://www.fsu.edu/cvdb/VDENNEN.rtf",
           "label": "Dennen FSU vita, doctoral candidate under chair section (2023)"
@@ -791,7 +796,6 @@
         }
       ],
       "confidence": "verified",
-      "notes": "Dissertation on how women use the Internet to learn about endometriosis; exact title unconfirmed.",
       "photo": "kari-word.jpg"
     },
     {
@@ -831,6 +835,10 @@
       "dissertationTitle": "Teacher Collaboration through Horizontal and Vertical Teams",
       "sources": [
         {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2025-1.pdf",
+          "label": "FSU Spring Commencement 2025 program (Major Professor: Dennen)"
+        },
+        {
           "url": "https://repository.lib.fsu.edu/islandora/object/fsu:1041738",
           "label": "DigiNole ETD record — 'Vanessa P. Dennen, professor directing dissertation'"
         },
@@ -844,7 +852,6 @@
         }
       ],
       "confidence": "verified",
-      "notes": "Degree type likely EdD (unconfirmed).",
       "photo": "megan-crombie.jpg"
     },
     {
@@ -853,7 +860,13 @@
       "degree": "PhD",
       "degreeField": "Instructional Systems & Learning Technologies",
       "institution": "Florida State University",
+      "year": 2023,
+      "dissertationTitle": "An Exploration of Elementary STEM Teachers' Behavioral and Cognitive Process in Digital Curation",
       "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2023-6.pdf",
+          "label": "FSU Summer Commencement 2023 program (Major Professor: Dennen)"
+        },
         {
           "url": "http://web.archive.org/web/20230802210823/https://www.fsu.edu/cvdb/VDENNEN.rtf",
           "label": "Dennen FSU vita, doctoral candidate under chair section (2023)"
@@ -867,8 +880,7 @@
           "label": "MEME Research Group (Dennen's lab) alumni page — photo source, © FSU"
         }
       ],
-      "confidence": "unverified",
-      "notes": "Graduation year (~2024) and final dissertation title unconfirmed. Topic: teachers as curators of digital resources and Personal Learning Networks.",
+      "confidence": "verified",
       "photo": "yujin-park.jpg"
     },
     {
@@ -920,6 +932,86 @@
       "confidence": "verified",
       "notes": "EdD 2023. Committee: Dennen (directing), Rutledge (univ. rep.), Ke, Klein.",
       "dissertationTitle": "Preservice Teachers' Perceptions and Readiness Entering Culturally and Linguistically Diverse Classrooms"
+    },
+    {
+      "id": "eric-wayne-debord",
+      "name": "Eric Wayne DeBord",
+      "degree": "EdD",
+      "degreeField": "Learning Design and Performance Technology",
+      "institution": "Florida State University",
+      "year": 2024,
+      "dissertationTitle": "Azure for Education: Exploring the Benefits of a Cross-Organizational Technology-Focused Community of Practice",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2024-6.pdf",
+          "label": "FSU Summer Commencement 2024 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "id": "yuen-man-tang",
+      "name": "Yuen Man Tang",
+      "degree": "EdD",
+      "degreeField": "Learning Design and Performance Technology",
+      "institution": "Florida State University",
+      "year": 2024,
+      "dissertationTitle": "Professional Learning for Online Teaching: A Multiple-Case Study of Higher Education Instructors in Hong Kong",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2024-1.pdf",
+          "label": "FSU Spring Commencement 2024 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "id": "veronica-jean-brewer",
+      "name": "Veronica Jean Brewer",
+      "degree": "EdD",
+      "degreeField": "Learning Design and Performance Technology",
+      "institution": "Florida State University",
+      "year": 2025,
+      "dissertationTitle": "Impact of a Simulation Utilizing Standardized Patients on Student Nurses' Self-Confidence, Self-Reported Competence, and Empathy",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2025-1.pdf",
+          "label": "FSU Spring Commencement 2025 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "id": "luis-alejandro-feigenbaum",
+      "name": "Luis Alejandro Feigenbaum",
+      "degree": "EdD",
+      "degreeField": "Learning Design and Performance Technology",
+      "institution": "Florida State University",
+      "year": 2025,
+      "dissertationTitle": "Self-Talk in a Cohort of Post-Professional Physical Therapy Residents: A Case Study with the Lens of Self-Regulation Theory",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2025-1.pdf",
+          "label": "FSU Spring Commencement 2025 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "id": "alexander-barrett",
+      "name": "Alexander Barrett",
+      "degree": "PhD",
+      "degreeField": "Instructional Systems & Learning Technologies",
+      "institution": "Florida State University",
+      "year": 2025,
+      "dissertationTitle": "Immersion in Virtual Reality-Based Teacher Training Simulations with Artificial Intelligence-Integrated Student Agents to Increase Learning Achievement for Early-Career Teachers",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2025-6.pdf",
+          "label": "FSU Summer Commencement 2025 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
     },
     {
       "id": "luther-gwaza",
@@ -2828,6 +2920,10 @@
       "type": "advisor",
       "sources": [
         {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2025-1.pdf",
+          "label": "FSU Spring Commencement 2025 program (Major Professor: Dennen)"
+        },
+        {
           "url": "http://web.archive.org/web/20230802210823/https://www.fsu.edu/cvdb/VDENNEN.rtf",
           "label": "Dennen FSU vita, doctoral candidate under chair section (2023)"
         },
@@ -2856,6 +2952,10 @@
       "type": "advisor",
       "sources": [
         {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2025-1.pdf",
+          "label": "FSU Spring Commencement 2025 program (Major Professor: Dennen)"
+        },
+        {
           "url": "https://repository.lib.fsu.edu/islandora/object/fsu:1041738",
           "label": "DigiNole ETD record — 'Vanessa P. Dennen, professor directing dissertation'"
         }
@@ -2867,6 +2967,10 @@
       "studentId": "yujin-park",
       "type": "advisor",
       "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2023-6.pdf",
+          "label": "FSU Summer Commencement 2023 program (Major Professor: Dennen)"
+        },
         {
           "url": "http://web.archive.org/web/20230802210823/https://www.fsu.edu/cvdb/VDENNEN.rtf",
           "label": "Dennen FSU vita, doctoral candidate under chair section (2023)"
@@ -2898,6 +3002,66 @@
         {
           "url": "http://web.archive.org/web/20240804052326/https://diginole.lib.fsu.edu/islandora/object/fsu%3A883172",
           "label": "DigiNole ETD record (archived) — Dennen professor directing dissertation"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "advisorId": "vanessa-dennen",
+      "studentId": "eric-wayne-debord",
+      "type": "advisor",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2024-6.pdf",
+          "label": "FSU Summer Commencement 2024 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "advisorId": "vanessa-dennen",
+      "studentId": "yuen-man-tang",
+      "type": "advisor",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2024-1.pdf",
+          "label": "FSU Spring Commencement 2024 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "advisorId": "vanessa-dennen",
+      "studentId": "veronica-jean-brewer",
+      "type": "advisor",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2025-1.pdf",
+          "label": "FSU Spring Commencement 2025 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "advisorId": "vanessa-dennen",
+      "studentId": "luis-alejandro-feigenbaum",
+      "type": "advisor",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2025-1.pdf",
+          "label": "FSU Spring Commencement 2025 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "advisorId": "vanessa-dennen",
+      "studentId": "alexander-barrett",
+      "type": "advisor",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2025-6.pdf",
+          "label": "FSU Summer Commencement 2025 program (Major Professor: Dennen)"
         }
       ],
       "confidence": "verified"

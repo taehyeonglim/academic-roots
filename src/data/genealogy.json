@@ -853,7 +853,6 @@
       "degree": "PhD",
       "degreeField": "Instructional Systems & Learning Technologies",
       "institution": "Florida State University",
-      "currentAffiliation": "Assistant Professor, College of Integrative Sciences and Arts, Arizona State University",
       "sources": [
         {
           "url": "http://web.archive.org/web/20230802210823/https://www.fsu.edu/cvdb/VDENNEN.rtf",
@@ -862,10 +861,6 @@
         {
           "url": "https://meme.create.fsu.edu/yujin-park/",
           "label": "MEME lab profile (dissertation topic)"
-        },
-        {
-          "url": "https://asu.elsevierpure.com/en/persons/yujin-park/",
-          "label": "ASU profile (affiliation)"
         },
         {
           "url": "https://meme.create.fsu.edu/people/",
@@ -882,7 +877,13 @@
       "degree": "PhD",
       "degreeField": "Instructional Systems & Learning Technologies",
       "institution": "Florida State University",
+      "year": 2024,
+      "dissertationTitle": "Social Media's Role in Addressing Educational Inequity: Focusing on Prospective First-Generation Students' College Exploration",
       "sources": [
+        {
+          "url": "https://eric.ed.gov/?id=ED656863",
+          "label": "ERIC dissertation record (PhD, Florida State University, 2024)"
+        },
         {
           "url": "http://web.archive.org/web/20230802210823/https://www.fsu.edu/cvdb/VDENNEN.rtf",
           "label": "Dennen FSU vita, doctoral candidate under chair section (2023)"
@@ -892,8 +893,7 @@
           "label": "MEME lab profile (dissertation topic)"
         }
       ],
-      "confidence": "unverified",
-      "notes": "Listed as MEME lab alumna (July 2026) but no ETD record found — graduation inferred. Topic: social media usage and disadvantaged students' college access.",
+      "confidence": "verified",
       "photo": "daeun-jung.jpg"
     },
     {
@@ -920,6 +920,118 @@
       "confidence": "verified",
       "notes": "EdD 2023. Committee: Dennen (directing), Rutledge (univ. rep.), Ke, Klein.",
       "dissertationTitle": "Preservice Teachers' Perceptions and Readiness Entering Culturally and Linguistically Diverse Classrooms"
+    },
+    {
+      "id": "luther-gwaza",
+      "name": "Luther Gwaza",
+      "degree": "EdD",
+      "degreeField": "Learning Design and Performance Technology",
+      "institution": "Florida State University",
+      "year": 2026,
+      "dissertationTitle": "Exploring Social Learning Processes in Interorganizational Joint Medicines Assessments",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2026-1D.pdf",
+          "label": "FSU Doctoral Spring Commencement 2026 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "id": "charles-hogan",
+      "name": "Charles Hogan",
+      "degree": "EdD",
+      "degreeField": "Learning Design and Performance Technology",
+      "institution": "Florida State University",
+      "year": 2026,
+      "dissertationTitle": "The Role of Social Media in Collegiate Athletic Recruitment: Student-Athlete Perceptions, Engagement, and Impact",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2026-1D.pdf",
+          "label": "FSU Doctoral Spring Commencement 2026 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "id": "meghan-lamont",
+      "name": "Meghan LaMont",
+      "degree": "EdD",
+      "degreeField": "Learning Design and Performance Technology",
+      "institution": "Florida State University",
+      "year": 2026,
+      "dissertationTitle": "Virtual Reality vs Case Studies: Impact on Clinical Judgment and Confidence in Nursing Students",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2026-1D.pdf",
+          "label": "FSU Doctoral Spring Commencement 2026 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "id": "sam-sprenkle",
+      "name": "Sam Sprenkle",
+      "degree": "EdD",
+      "degreeField": "Learning Design and Performance Technology",
+      "institution": "Florida State University",
+      "year": 2026,
+      "dissertationTitle": "An Examination of Leadership Competency Domains and Job Descriptions for Medium and Large Public and Private Organizations",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2026-1D.pdf",
+          "label": "FSU Doctoral Spring Commencement 2026 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "id": "dawn-fae-adolfson",
+      "name": "Dawn Fae Adolfson",
+      "degree": "PhD",
+      "degreeField": "Instructional Systems & Learning Technologies",
+      "institution": "Florida State University",
+      "year": 2026,
+      "dissertationTitle": "An Exploration of Students' Perceptions of Learning Objectives and the Role of Self-Regulated Learning in Online Higher Education Courses",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2026-1D.pdf",
+          "label": "FSU Doctoral Spring Commencement 2026 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "id": "jaesung-hur",
+      "name": "Jaesung Hur",
+      "degree": "PhD",
+      "degreeField": "Instructional Systems & Learning Technologies",
+      "institution": "Florida State University",
+      "year": 2026,
+      "dissertationTitle": "Exploring Students' Perceived Time Demands and Time Management Strategies in an Online Course",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2026-1D.pdf",
+          "label": "FSU Doctoral Spring Commencement 2026 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "id": "nuodi-zhang",
+      "name": "Nuodi Zhang",
+      "degree": "PhD",
+      "degreeField": "Instructional Systems & Learning Technologies",
+      "institution": "Florida State University",
+      "year": 2026,
+      "dissertationTitle": "Supporting Preservice Teachers' Interpretations of Student Resources and Responsive Teaching in AI-Supported Teaching Simulation",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2026-1D.pdf",
+          "label": "FSU Doctoral Spring Commencement 2026 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
     },
     {
       "id": "robert-tennyson",
@@ -2772,7 +2884,7 @@
           "label": "Dennen FSU vita, doctoral candidate under chair section (2023)"
         }
       ],
-      "confidence": "unverified"
+      "confidence": "verified"
     },
     {
       "advisorId": "vanessa-dennen",
@@ -2786,6 +2898,90 @@
         {
           "url": "http://web.archive.org/web/20240804052326/https://diginole.lib.fsu.edu/islandora/object/fsu%3A883172",
           "label": "DigiNole ETD record (archived) — Dennen professor directing dissertation"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "advisorId": "vanessa-dennen",
+      "studentId": "luther-gwaza",
+      "type": "advisor",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2026-1D.pdf",
+          "label": "FSU Doctoral Spring Commencement 2026 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "advisorId": "vanessa-dennen",
+      "studentId": "charles-hogan",
+      "type": "advisor",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2026-1D.pdf",
+          "label": "FSU Doctoral Spring Commencement 2026 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "advisorId": "vanessa-dennen",
+      "studentId": "meghan-lamont",
+      "type": "advisor",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2026-1D.pdf",
+          "label": "FSU Doctoral Spring Commencement 2026 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "advisorId": "vanessa-dennen",
+      "studentId": "sam-sprenkle",
+      "type": "advisor",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2026-1D.pdf",
+          "label": "FSU Doctoral Spring Commencement 2026 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "advisorId": "vanessa-dennen",
+      "studentId": "dawn-fae-adolfson",
+      "type": "advisor",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2026-1D.pdf",
+          "label": "FSU Doctoral Spring Commencement 2026 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "advisorId": "vanessa-dennen",
+      "studentId": "jaesung-hur",
+      "type": "advisor",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2026-1D.pdf",
+          "label": "FSU Doctoral Spring Commencement 2026 program (Major Professor: Dennen)"
+        }
+      ],
+      "confidence": "verified"
+    },
+    {
+      "advisorId": "vanessa-dennen",
+      "studentId": "nuodi-zhang",
+      "type": "advisor",
+      "sources": [
+        {
+          "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2026-1D.pdf",
+          "label": "FSU Doctoral Spring Commencement 2026 program (Major Professor: Dennen)"
         }
       ],
       "confidence": "verified"

@@ -64,7 +64,7 @@ interface RingGeometry {
   spacing: number;
 }
 
-const ROOMY: RingGeometry = { first: 122, gap: 85, spacing: 78 };
+const ROOMY: RingGeometry = { first: 140, gap: 84, spacing: 78 };
 const COMPACT: RingGeometry = { first: 74, gap: 47, spacing: 45 };
 const CLUSTER: RingGeometry = { first: 46, gap: 22, spacing: 21 };
 
@@ -180,8 +180,8 @@ export function layoutFocus(
   const geometry = compact ? COMPACT : ROOMY;
   const spots = new Map<string, Spot>();
   const guides: RingGuide[] = [];
-  // Year labels are wider than a face once the rings are drawn small.
-  const reserved = compact ? 2 : 1;
+  // A year label is wider than a face, so it takes the room of two.
+  const reserved = 2;
   const still = { radius: 0, angle: 0, ring: -1 };
   spots.set(focusId, { cx: 0, cy: 0, ...still, scale: compact ? 1.5 : 2 });
 
@@ -198,15 +198,17 @@ export function layoutFocus(
         radius,
         angle: TOP + step * (i + (reserved + 1) / 2),
         ring: guides.length - 1,
-        scale: index.students.has(person.id) ? 1.2 : 1,
+        scale: index.students.has(person.id) ? 1.1 : 1,
       });
     });
   }
 
   // Their own advisor waits in the corner outside the rings, one press away.
   (index.advisors.get(focusId) ?? []).forEach((id, i) => {
-    const distance = reach + (compact ? 58 : 84);
-    const angle = Math.PI * (i % 2 === 0 ? 1.25 : 1.75);
+    const distance = reach + (compact ? 58 : 112);
+    // Low enough in the corner to stay clear of the button above it.
+    const lean = compact ? 0.25 : 0.22;
+    const angle = Math.PI * (i % 2 === 0 ? 1 + lean : 2 - lean);
     spots.set(id, {
       cx: Math.cos(angle) * distance,
       cy: Math.sin(angle) * distance,

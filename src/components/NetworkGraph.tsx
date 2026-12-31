@@ -30,11 +30,17 @@ const RING_STAGGER_MS = 260;
 const SWIRL = 1.1;
 /** One full turn of the innermost ring; each ring outside it is slower. */
 const TURN_MS = 200_000;
-const PADDING = { top: 60, right: 14, bottom: 46, left: 14 };
+const PADDING = { top: 66, right: 14, bottom: 46, left: 14 };
 /** Open rings leave the corners free, so buttons there need no extra room. */
 const RING_PADDING = 14;
 /** Room above the rings for the name that does not fit inside them on a phone. */
 const COMPACT_TITLE = 116;
+/** The bottom left corner the legend covers, margins included. */
+const LEGEND = { width: 216, height: 160 };
+/** How far open rings may move over to stay clear of the legend. */
+const LEGEND_SHIFT = 60;
+/** How far a name reaches past its ring's bounds, in layout units. */
+const NAME_REACH = 37;
 
 const ease = (t: number) => 1 - (1 - t) ** 3;
 const mix = (a: number, b: number, t: number) => a + (b - a) * t;
@@ -107,6 +113,32 @@ export function NetworkGraph({ data, selectedId, onSelect }: Props) {
     [index, focusId, compact, wide],
   );
 
+  /** Where the layout sits on the stage, and whether it leaves the legend its corner. */
+  const fit = useMemo(() => {
+    const { bounds } = layout;
+    const top = !focusId ? PADDING.top : compact ? COMPACT_TITLE : RING_PADDING;
+    const bottom = focusId && !compact ? RING_PADDING : PADDING.bottom;
+    const room = {
+      width: size.width - PADDING.left - PADDING.right,
+      height: size.height - top - bottom,
+    };
+    const zoom = Math.max(
+      0.1,
+      Math.min(room.width / bounds.width, room.height / bounds.height, focusId ? 1.25 : 1.7),
+    );
+    const spare = (room.width - bounds.width * zoom) / 2;
+    const shift = focusId && !compact ? Math.max(0, Math.min(LEGEND_SHIFT, spare - 24)) : 0;
+    const originX = PADDING.left + room.width / 2 - (bounds.x + bounds.width / 2) * zoom + shift;
+    const originY = top + room.height / 2 - (bounds.y + bounds.height / 2) * zoom;
+    const toLegend = Math.hypot(
+      Math.max(0, originX - LEGEND.width),
+      Math.max(0, size.height - LEGEND.height - originY),
+    );
+    const legendFits =
+      !compact && (!focusId || toLegend > (bounds.width / 2 + NAME_REACH) * zoom);
+    return { zoom, originX, originY, legendFits };
+  }, [layout, size, focusId, compact]);
+
   const stageRef = useRef<HTMLDivElement>(null);
   const tipRef = useRef<HTMLDivElement>(null);
   const nodeRefs = useRef(new Map<string, SVGGElement>());
@@ -136,19 +168,7 @@ export function NetworkGraph({ data, selectedId, onSelect }: Props) {
   useLayoutEffect(() => {
     if (size.width === 0 || size.height === 0) return;
 
-    const { bounds } = layout;
-    const top = !focusId ? PADDING.top : compact ? COMPACT_TITLE : RING_PADDING;
-    const bottom = focusId && !compact ? RING_PADDING : PADDING.bottom;
-    const room = {
-      width: size.width - PADDING.left - PADDING.right,
-      height: size.height - top - bottom,
-    };
-    const zoom = Math.max(
-      0.1,
-      Math.min(room.width / bounds.width, room.height / bounds.height, focusId ? 1.25 : 1.7),
-    );
-    const originX = PADDING.left + room.width / 2 - (bounds.x + bounds.width / 2) * zoom;
-    const originY = top + room.height / 2 - (bounds.y + bounds.height / 2) * zoom;
+    const { zoom, originX, originY } = fit;
 
     if (shown.current?.layout !== layout) {
       // Only a change of picture is animated; a resize just redraws.
@@ -265,7 +285,12 @@ export function NetworkGraph({ data, selectedId, onSelect }: Props) {
           const angle = guide.angle + (spin.current[i] ?? 0) - (1 - t) * SWIRL;
           const x = originX + Math.cos(angle) * radius;
           const y = originY + Math.sin(angle) * radius;
-          label.setAttribute("transform", `translate(${x.toFixed(2)} ${y.toFixed(2)})`);
+          // Lying along its ring, a label never reaches into the rings beside it.
+          const lean = Math.atan(-Math.cos(angle) / (Math.sin(angle) || 1e-6));
+          label.setAttribute(
+            "transform",
+            `translate(${x.toFixed(2)} ${y.toFixed(2)}) rotate(${((lean * 180) / Math.PI).toFixed(2)})`,
+          );
           label.style.opacity = t.toFixed(3);
         }
       });
@@ -299,7 +324,7 @@ export function NetworkGraph({ data, selectedId, onSelect }: Props) {
 
     draw(before);
     return () => cancelAnimationFrame(frame);
-  }, [layout, size, focusId, compact, resting, reducedMotion, tipId, index, people, data]);
+  }, [layout, fit, size, focusId, resting, reducedMotion, tipId, index, people, data]);
 
   const open = (id: string) => {
     if (index.students.has(id) && id !== focusId) {
@@ -332,7 +357,7 @@ export function NetworkGraph({ data, selectedId, onSelect }: Props) {
   return (
     <div
       ref={stageRef}
-      className={`network ${focusId ? "is-focus" : "is-overview"} ${compact ? "is-compact" : ""} ${dimming ? "is-dimming" : ""}`}
+      className={`network ${focusId ? "is-focus" : "is-overview"} ${compact ? "is-compact" : ""} ${fit.legendFits ? "" : "covers-legend"} ${dimming ? "is-dimming" : ""}`}
     >
       <svg
         className="network-svg"
@@ -495,7 +520,10 @@ export function NetworkGraph({ data, selectedId, onSelect }: Props) {
               )}
               {isCenter && !compact && (
                 <text className="network-center-name" textAnchor="middle" y={AVATAR_RADIUS + 11}>
-                  <tspan x={0}>{person.name}</tspan>
+                  <tspan x={0}>{first}</tspan>
+                  <tspan x={0} dy={8}>
+                    {last}
+                  </tspan>
                   <tspan x={0} dy={8} className="network-center-count">
                     {strings.networkStudentCount(index.students.get(person.id)?.length ?? 0)}
                   </tspan>

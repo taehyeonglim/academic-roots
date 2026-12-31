@@ -369,6 +369,8 @@ body {
   position: absolute;
   inset: 0;
   overflow: hidden;
+  /* Keeps the buttons and name tag under the details sheet on a phone. */
+  isolation: isolate;
 }
 
 .network-svg {
@@ -586,6 +588,11 @@ body {
   bottom: 14px;
 }
 
+/* Where the drawing needs that corner, the legend gives way. */
+.network.covers-legend ~ .legend {
+  display: none;
+}
+
 /* With rings open there is no free strip below them; the legend carries the hint. */
 .is-focus:not(.is-compact) .network-caption {
   display: none;
@@ -620,6 +627,16 @@ body {
   font-size: 13px;
   text-align: center;
   pointer-events: none;
+}
+
+/* A small stage has the pause button beside the hint, not room to center it. */
+.is-compact .network-caption {
+  left: 14px;
+  right: 104px;
+  bottom: 14px;
+  transform: none;
+  text-align: left;
+  font-size: 12px;
 }
 
 @media (prefers-reduced-motion: reduce) {

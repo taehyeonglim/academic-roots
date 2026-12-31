@@ -66,6 +66,9 @@ for the full research log, including dead ends.
 - **Generational grid layout** — ancestors stack above the anchor; 46
   graduates wrap into a year-sorted grid below, so the whole tree fits on
   one screen
+- **Network view** — a switch at the top right swaps the tree for a radial
+  view (`#network`): pressing an advisor puts their graduates on slowly turning
+  rings by graduation year, oldest innermost
 - **Focus on click** — selecting a person dims everyone outside their direct
   advisor/student neighborhood and highlights their edges
 - **Detail panel** — degree, dissertation title, current affiliation, external

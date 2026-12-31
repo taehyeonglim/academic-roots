@@ -307,6 +307,332 @@ body {
   max-width: 170px;
 }
 
+/* ---------- view switch and stage buttons ---------- */
+.view-switch {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 6;
+  display: flex;
+  padding: 3px;
+  gap: 2px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+
+.view-switch button {
+  min-height: 34px;
+  padding: 0 16px;
+  border: none;
+  border-radius: 999px;
+  background: none;
+  color: var(--muted);
+  font: 600 13px var(--sans);
+  cursor: pointer;
+}
+
+.view-switch button:hover {
+  color: var(--ink);
+}
+
+.view-switch button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--surface);
+}
+
+.stage-button {
+  position: absolute;
+  z-index: 6;
+  min-height: 36px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font: 600 13px var(--sans);
+  cursor: pointer;
+}
+
+.stage-button:hover {
+  border-color: var(--accent);
+}
+
+.view-switch button:focus-visible,
+.stage-button:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+/* ---------- network view ---------- */
+.network {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.network-svg {
+  display: block;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.network-ground {
+  fill: transparent;
+}
+
+.network-guide {
+  fill: none;
+  stroke: var(--accent);
+  stroke-opacity: 0.32;
+  stroke-width: 1;
+  pointer-events: none;
+}
+
+.network-edges {
+  pointer-events: none;
+}
+
+.network-edge {
+  stroke: var(--edge);
+  stroke-opacity: 0.3;
+  stroke-width: 1;
+}
+
+.network-edge.is-active {
+  stroke: var(--accent);
+  stroke-opacity: 1;
+  stroke-width: 2;
+}
+
+.network-years {
+  pointer-events: none;
+}
+
+.network-years rect {
+  fill: var(--accent-soft);
+}
+
+.network-years text {
+  fill: #6d5514;
+  font: 700 12px var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+
+.is-compact .network-years text {
+  font-size: 11px;
+}
+
+.network-hub {
+  cursor: pointer;
+}
+
+.network-hub-area {
+  fill: var(--accent-soft);
+  fill-opacity: 0;
+  transition: fill-opacity 0.2s ease;
+}
+
+.network-hub:hover .network-hub-area {
+  fill-opacity: 0.6;
+}
+
+.network-hub-name {
+  fill: var(--ink);
+  font: 700 15px var(--serif);
+}
+
+.network-hub-count {
+  fill: var(--muted);
+  font: 12px var(--sans);
+}
+
+.network-node {
+  cursor: pointer;
+  outline: none;
+}
+
+/* Overview dots are for looking; the whole cluster is the press target. */
+.is-overview.is-compact .network-node:not(.is-hub) {
+  pointer-events: none;
+}
+
+.network-hit {
+  fill: transparent;
+}
+
+.network-avatar {
+  transition: transform 0.18s ease;
+}
+
+.network-disc {
+  fill: var(--accent-soft);
+}
+
+.network-rim {
+  fill: none;
+  stroke: #cfc8b8;
+  stroke-width: 1.5;
+}
+
+.network-halo {
+  fill: var(--accent-soft);
+}
+
+.network-initials {
+  fill: var(--accent);
+  font: 700 13px var(--sans);
+}
+
+.network-node.is-hub .network-rim {
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+
+.network-node.is-unverified .network-rim {
+  stroke-dasharray: 3 3;
+}
+
+.network-node.is-hovered .network-avatar,
+.network-node.is-selected:not(.is-center) .network-avatar {
+  transform: scale(1.2);
+}
+
+.network-node.is-selected .network-rim,
+.network-node:focus-visible .network-rim {
+  stroke: var(--ink);
+  stroke-width: 2.5;
+  stroke-dasharray: none;
+}
+
+.network-name {
+  fill: var(--ink);
+  font: 12.5px/1 var(--serif);
+  paint-order: stroke;
+  stroke: var(--bg);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+
+.network-center-name {
+  fill: var(--ink);
+  font: 700 7.5px var(--serif);
+  paint-order: stroke;
+  stroke: var(--bg);
+  stroke-width: 2.5px;
+  stroke-linejoin: round;
+}
+
+.network-center-count {
+  fill: var(--muted);
+  font: 5.8px var(--sans);
+}
+
+.is-dimming .network-node:not(.is-selected):not(.is-center):not(.is-hovered) .network-avatar,
+.is-dimming .network-node:not(.is-selected):not(.is-center):not(.is-hovered) .network-name {
+  opacity: 0.4;
+}
+
+/* The anchor asks to be pressed first, then settles. */
+.is-overview .network-node.is-anchor .network-disc {
+  animation: network-pulse 1.4s ease-out 0.8s 3;
+}
+
+@keyframes network-pulse {
+  0% {
+    stroke: var(--accent);
+    stroke-opacity: 0.55;
+    stroke-width: 0;
+  }
+  100% {
+    stroke: var(--accent);
+    stroke-opacity: 0;
+    stroke-width: 44px;
+  }
+}
+
+.network-tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 4;
+  display: grid;
+  gap: 1px;
+  padding: 6px 11px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--surface);
+  text-align: center;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.network-tip strong {
+  font: 700 13px var(--serif);
+}
+
+.network-tip span {
+  font-size: 11.5px;
+  color: #d8d2c4;
+}
+
+.network-back {
+  top: 14px;
+  left: 14px;
+}
+
+.network-pause {
+  right: 14px;
+  bottom: 14px;
+}
+
+/* With rings open there is no free strip below them; the legend carries the hint. */
+.is-focus:not(.is-compact) .network-caption {
+  display: none;
+}
+
+.network-title {
+  position: absolute;
+  top: 64px;
+  left: 14px;
+  right: 14px;
+  margin: 0;
+  display: grid;
+  gap: 1px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  pointer-events: none;
+}
+
+.network-title strong {
+  color: var(--ink);
+  font: 700 18px var(--serif);
+}
+
+.network-caption {
+  position: absolute;
+  left: 50%;
+  bottom: 22px;
+  transform: translateX(-50%);
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .network-avatar,
+  .network-hub-area {
+    transition: none;
+  }
+
+  .is-overview .network-node.is-anchor .network-disc {
+    animation: none;
+  }
+}
+
 /* ---------- detail panel ---------- */
 .panel {
   width: 360px;
@@ -508,5 +834,18 @@ body {
 
   .panel.is-open {
     transform: translateY(0);
+  }
+
+  .legend.in-network {
+    display: none;
+  }
+
+  .network-caption {
+    left: 14px;
+    right: 104px;
+    bottom: 14px;
+    transform: none;
+    text-align: left;
+    font-size: 12px;
   }
 }

@@ -1,4 +1,5 @@
 import { strings } from "../strings";
+import type { ViewMode } from "./ViewSwitch";
 
 function LegendLine({ dash }: { dash?: string }) {
   return (
@@ -8,9 +9,9 @@ function LegendLine({ dash }: { dash?: string }) {
   );
 }
 
-export function Legend() {
+export function Legend({ mode }: { mode: ViewMode }) {
   return (
-    <div className="legend">
+    <div className={`legend ${mode === "network" ? "in-network" : ""}`}>
       <div className="legend-row">
         <LegendLine />
         <span>{strings.legendAdvisor}</span>
@@ -27,7 +28,9 @@ export function Legend() {
         <span className="legend-node-sample" aria-hidden="true" />
         <span>{strings.legendUnverifiedNode}</span>
       </div>
-      <div className="legend-row legend-hint">{strings.legendDimHint}</div>
+      <div className="legend-row legend-hint">
+        {mode === "network" ? strings.legendRingHint : strings.legendDimHint}
+      </div>
     </div>
   );
 }

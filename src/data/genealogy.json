@@ -252,10 +252,15 @@
         {
           "url": "http://web.archive.org/web/20240718042138/https://diginole.lib.fsu.edu/islandora/object/fsu:183124",
           "label": "DigiNole ETD record (archived) — full name, final title, Dennen directing"
+        },
+        {
+          "url": "https://www.edutopia.org/profile/melinda-sota",
+          "label": "Edutopia profile — photo source, © George Lucas Educational Foundation"
         }
       ],
       "confidence": "verified",
-      "notes": "Dennen's CV lists the working title 'Metaphor as a Facilitator of Conceptual Change'; the deposited FSU dissertation carries the title above."
+      "notes": "Dennen's CV lists the working title 'Metaphor as a Facilitator of Conceptual Change'; the deposited FSU dissertation carries the title above.",
+      "photo": "m-sota.jpg"
     },
     {
       "id": "j-b-myers",
@@ -319,9 +324,14 @@
         {
           "url": "https://doi.org/10.1177/1046496416685159",
           "label": "Joo & Dennen, Small Group Research 2017 (name corroboration)"
+        },
+        {
+          "url": "https://college-of-education.konkuk.ac.kr/college-of-education/14156/subview.do",
+          "label": "Konkuk University College of Education faculty page — photo source, © Konkuk University"
         }
       ],
-      "confidence": "verified"
+      "confidence": "verified",
+      "photo": "m-h-joo.jpg"
     },
     {
       "id": "s-hao",
@@ -375,9 +385,14 @@
         {
           "url": "https://eric.ed.gov/?id=ED570609",
           "label": "ERIC dissertation record (full name)"
+        },
+        {
+          "url": "https://experts.okstate.edu/kayla.jiang",
+          "label": "Oklahoma State University Experts profile — photo source, © Oklahoma State University"
         }
       ],
-      "confidence": "verified"
+      "confidence": "verified",
+      "photo": "w-jiang.jpg"
     },
     {
       "id": "a-chauhan",
@@ -487,9 +502,14 @@
         {
           "url": "https://registrar.fsu.edu/sites/g/files/upcbnu3886/files/documents/archive-commencement-programs/2018-9.pdf",
           "label": "FSU Fall 2018 commencement program — full name, title, Major Professor: Dennen"
+        },
+        {
+          "url": "https://managingghana.com/2024/08/21/a-new-approach-to-teaching-and-learning-in-the-21st-century-by-dr-nefertiti-puplampu/",
+          "label": "Managing Ghana article — photo source, © Managing Ghana"
         }
       ],
-      "confidence": "verified"
+      "confidence": "verified",
+      "photo": "n-a-puplampu.jpg"
     },
     {
       "id": "f-b-marshall",
@@ -927,11 +947,16 @@
         {
           "url": "http://web.archive.org/web/20240804052326/https://diginole.lib.fsu.edu/islandora/object/fsu%3A883172",
           "label": "DigiNole ETD record (archived) — full name, title, EdD, Dennen directing"
+        },
+        {
+          "url": "https://www.idecorp.com/ide-appoints-shane-beauford-to-director-of-educational-equity/",
+          "label": "IDE Corp. news post — photo source, © IDE Corp."
         }
       ],
       "confidence": "verified",
       "notes": "EdD 2023. Committee: Dennen (directing), Rutledge (univ. rep.), Ke, Klein.",
-      "dissertationTitle": "Preservice Teachers' Perceptions and Readiness Entering Culturally and Linguistically Diverse Classrooms"
+      "dissertationTitle": "Preservice Teachers' Perceptions and Readiness Entering Culturally and Linguistically Diverse Classrooms",
+      "photo": "s-n-beauford.jpg"
     },
     {
       "id": "eric-wayne-debord",
@@ -961,9 +986,14 @@
         {
           "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2024-1.pdf",
           "label": "FSU Spring Commencement 2024 program (Major Professor: Dennen)"
+        },
+        {
+          "url": "https://meme.create.fsu.edu/giovanna-tang/",
+          "label": "MEME Research Group (Dennen's lab) profile — photo source, © FSU"
         }
       ],
-      "confidence": "verified"
+      "confidence": "verified",
+      "photo": "yuen-man-tang.jpg"
     },
     {
       "id": "veronica-jean-brewer",
@@ -993,9 +1023,14 @@
         {
           "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2025-1.pdf",
           "label": "FSU Spring Commencement 2025 program (Major Professor: Dennen)"
+        },
+        {
+          "url": "https://miamihurricanes.com/staff/luis-feigenbaum",
+          "label": "Miami Hurricanes staff page — photo source, © University of Miami"
         }
       ],
-      "confidence": "verified"
+      "confidence": "verified",
+      "photo": "luis-alejandro-feigenbaum.jpg"
     },
     {
       "id": "alexander-barrett",
@@ -1009,9 +1044,14 @@
         {
           "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2025-6.pdf",
           "label": "FSU Summer Commencement 2025 program (Major Professor: Dennen)"
+        },
+        {
+          "url": "https://alexjamesbarrett.com/",
+          "label": "Personal site — photo source, © Alex Barrett (CC BY-SA 4.0; cropped)"
         }
       ],
-      "confidence": "verified"
+      "confidence": "verified",
+      "photo": "alexander-barrett.jpg"
     },
     {
       "id": "luther-gwaza",
@@ -1041,9 +1081,14 @@
         {
           "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2026-1D.pdf",
           "label": "FSU Doctoral Spring Commencement 2026 program (Major Professor: Dennen)"
+        },
+        {
+          "url": "https://saas.fsu.edu/charlie-hogan",
+          "label": "FSU Student-Athlete Academic Services staff page — photo source, © FSU"
         }
       ],
-      "confidence": "verified"
+      "confidence": "verified",
+      "photo": "charles-hogan.jpg"
     },
     {
       "id": "meghan-lamont",
@@ -1089,9 +1134,14 @@
         {
           "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2026-1D.pdf",
           "label": "FSU Doctoral Spring Commencement 2026 program (Major Professor: Dennen)"
+        },
+        {
+          "url": "https://www.usf.edu/innovative-education/digital-learning/discover-digital-learning/dawn-adolfson.aspx",
+          "label": "USF Innovative Education staff page — photo source, © USF"
         }
       ],
-      "confidence": "verified"
+      "confidence": "verified",
+      "photo": "dawn-fae-adolfson.jpg"
     },
     {
       "id": "jaesung-hur",
@@ -1105,9 +1155,14 @@
         {
           "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2026-1D.pdf",
           "label": "FSU Doctoral Spring Commencement 2026 program (Major Professor: Dennen)"
+        },
+        {
+          "url": "https://www.redlands.edu/faculty-and-staff-directory/school-of-education/jaesung-hur",
+          "label": "University of Redlands directory — photo source, © University of Redlands"
         }
       ],
-      "confidence": "verified"
+      "confidence": "verified",
+      "photo": "jaesung-hur.jpg"
     },
     {
       "id": "nuodi-zhang",
@@ -1121,9 +1176,14 @@
         {
           "url": "https://registrar.fsu.edu/sites/default/files/documents/archive-commencement-programs/2026-1D.pdf",
           "label": "FSU Doctoral Spring Commencement 2026 program (Major Professor: Dennen)"
+        },
+        {
+          "url": "https://nuodiz.github.io",
+          "label": "Personal site — photo source, © Nuodi Zhang"
         }
       ],
-      "confidence": "verified"
+      "confidence": "verified",
+      "photo": "nuodi-zhang.jpg"
     },
     {
       "id": "robert-tennyson",
@@ -2258,12 +2318,17 @@
         {
           "url": "https://s3.amazonaws.com/rm3.photos.prod.readmedia.com/students/5263267/photos/original/herbfiestervita_public.pdf",
           "label": "His vita: 'Dissertation Chair: Dr. Charles M. Reigeluth'"
+        },
+        {
+          "url": "https://www.valdosta.edu/about-vsu/valdosta-state-university-news/releases/2012/11/herb-fiester-joins-college-of-education-faculty.php",
+          "label": "Valdosta State University news release (2012) — photo source, © VSU"
         }
       ],
       "confidence": "verified",
       "year": 2010,
       "dissertationTitle": "Using Heuristic Task Analysis to Create Web-Based Instructional (WBI) Design Theory",
-      "currentAffiliation": "Valdosta State University"
+      "currentAffiliation": "Valdosta State University",
+      "photo": "herbert-fiester.jpg"
     },
     {
       "id": "pratima-dutta",
@@ -2511,10 +2576,15 @@
         {
           "url": "https://iucat.iu.edu/catalog/16054246",
           "label": "IUCAT record — DAI 78-02(E): 'Advisors: Charles M. Reigeluth; Thomas A. Brush'"
+        },
+        {
+          "url": "https://www.ut.edu/directory/kim-minkyoung",
+          "label": "University of Tampa directory — photo source, © University of Tampa"
         }
       ],
       "confidence": "verified",
-      "notes": "Co-advised by Thomas A. Brush."
+      "notes": "Co-advised by Thomas A. Brush.",
+      "photo": "minkyoung-kim.jpg"
     }
   ],
   "relationships": [

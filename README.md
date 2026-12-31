@@ -111,8 +111,22 @@ Corrections are welcome — especially from the people in the tree.
   via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:M._David_Merrill_(3662310676)_(2).jpg)
 - **Vanessa P. Dennen** — official faculty photo, © Florida State University
 - **Charles M. Reigeluth** — official directory photo, © Indiana University
+- **Yuen Man Tang** — [MEME Research Group profile](https://meme.create.fsu.edu/giovanna-tang/), © Florida State University
+- **Charles Hogan** — [FSU staff page](https://saas.fsu.edu/charlie-hogan), © Florida State University
+- **Nuodi Zhang** — [personal site](https://nuodiz.github.io), © Nuodi Zhang
+- **Dawn Fae Adolfson** — [USF staff page](https://www.usf.edu/innovative-education/digital-learning/discover-digital-learning/dawn-adolfson.aspx), © University of South Florida
+- **Jaesung Hur** — [University of Redlands directory](https://www.redlands.edu/faculty-and-staff-directory/school-of-education/jaesung-hur), © University of Redlands
+- **Luis Alejandro Feigenbaum** — [Miami Hurricanes staff page](https://miamihurricanes.com/staff/luis-feigenbaum), © University of Miami
+- **Alexander Barrett** — [personal site](https://alexjamesbarrett.com/), © Alex Barrett, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), cropped and shown in black and white
+- **Shané Nicole Beauford** — [IDE Corp. news post](https://www.idecorp.com/ide-appoints-shane-beauford-to-director-of-educational-equity/), © IDE Corp.
+- **Melinda Sota** — [Edutopia profile](https://www.edutopia.org/profile/melinda-sota), © George Lucas Educational Foundation
+- **Min-Ho Joo** — [Konkuk University faculty page](https://college-of-education.konkuk.ac.kr/college-of-education/14156/subview.do), © Konkuk University
+- **Wenting Jiang** — [Oklahoma State University Experts profile](https://experts.okstate.edu/kayla.jiang), © Oklahoma State University
+- **Nefertiti Adikwo Puplampu** — [Managing Ghana article](https://managingghana.com/2024/08/21/a-new-approach-to-teaching-and-learning-in-the-21st-century-by-dr-nefertiti-puplampu/), © Managing Ghana
+- **Minkyoung Kim** — [University of Tampa directory](https://www.ut.edu/directory/kim-minkyoung), © University of Tampa
+- **Herbert R. Fiester** — [Valdosta State University news release](https://www.valdosta.edu/about-vsu/valdosta-state-university-news/releases/2012/11/herb-fiester-joins-college-of-education-faculty.php), © Valdosta State University
 
-University photos are used here for a non-commercial academic tribute; rights
+These photos are used here for a non-commercial academic tribute; rights
 remain with their owners. If you own one of these photos and would like it
 removed or credited differently, please open an issue.
 
